@@ -1,9 +1,13 @@
 # Samva
 
-Samva is an email API. Send your app's email in one typed call, and get delivery events and
-customer replies back as signed webhooks.
+Samva is email and WhatsApp for AI agents. An agent gets its own email address and WhatsApp number,
+sends and receives on both through one API, the hosted MCP server, or the CLI, gets every reply
+back threaded to its conversation, and works under rules that hold what a person should approve.
 
-[Start sending free](https://samva.dev/signup) · [Read the documentation](https://samva.dev/docs)
+The same platform is an email and WhatsApp API for developers: send in one typed call, and get
+delivery events and customer replies back as signed webhooks.
+
+[Start building free](https://samva.dev/signup) · [Read the documentation](https://samva.dev/docs) · [Hosted MCP server](https://samva.dev/mcp-server)
 
 ## Repositories
 
