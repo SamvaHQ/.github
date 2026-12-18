@@ -1,31 +1,37 @@
 # Samva
 
-Samva is email and WhatsApp for AI agents. An agent gets its own email address and WhatsApp number,
-sends and receives on both through one API, the hosted MCP server, or the CLI, gets every reply
-back threaded to its conversation, and works under rules that hold what a person should approve.
+[Samva](https://samva.dev) gives businesses an email inbox and an AI assistant that can
+answer enquiries and book appointments over email and WhatsApp.
 
-The same platform is an email and WhatsApp API for developers: send in one typed call, and get
-delivery events and customer replies back as signed webhooks.
+Use the same API to send messages from your app, give an agent an inbox, or ask a teammate
+to approve a reply before it goes out.
 
-[Start building free](https://samva.dev/signup) · [Read the documentation](https://samva.dev/docs) · [Hosted MCP server](https://samva.dev/mcp-server)
+## Start building
 
-## Repositories
+- [Send your first email](https://samva.dev/docs/developers) with the TypeScript SDK and check its delivery status.
+- [Give an agent an inbox](https://samva.dev/docs/mailboxes) and
+  [choose which actions need approval](https://samva.dev/docs/mailboxes/approvals).
+- [Connect a customer's WhatsApp number](https://samva.dev/docs/channels/whatsapp/onboard-customers)
+  so they can send and receive messages through your app.
+- [Connect an MCP client](https://samva.dev/docs/developers/mcp) to work with Samva from an
+  assistant you already use.
 
-| Repository                                                      | What it holds                                                                           |
-| --------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| [samva-typescript](https://github.com/SamvaHQ/samva-typescript) | Source of the TypeScript SDK (`samva`), `@samva/webhooks`, and `@samva/mailbox`         |
-| [samva-cli](https://github.com/SamvaHQ/samva-cli)               | Source of the `samva` CLI, with native downloads for macOS and Linux on every release   |
-| [samva-openapi](https://github.com/SamvaHQ/samva-openapi)       | The OpenAPI 3.1 description of the API, versioned and checksummed for client generators |
-| [SML](https://github.com/SamvaHQ/SML)                           | Author email templates in TSX, then compile, check, and preview them locally            |
-| [samva](https://github.com/SamvaHQ/samva)                       | Examples, cookbooks, and agent plugins for integrating Samva                            |
+## Find the code
 
-## Contributing
+| Repository | What you'll find |
+| --- | --- |
+| [samva](https://github.com/SamvaHQ/samva) | Runnable examples, integration packages, cookbooks and agent plugins |
+| [samva-typescript](https://github.com/SamvaHQ/samva-typescript) | The TypeScript SDK (`samva`) and webhook signature verification (`@samva/webhooks`) |
+| [samva-cli](https://github.com/SamvaHQ/samva-cli) | The `@samva/cli` package and native downloads for macOS and Linux |
+| [samva-openapi](https://github.com/SamvaHQ/samva-openapi) | Versioned OpenAPI descriptions and checksums for generating clients |
+| [SML](https://github.com/SamvaHQ/SML) | A starter project and tools to write, preview and test email templates in TSX |
 
-Issues and pull requests are welcome in every repository. The SDK, CLI, and OpenAPI repositories
-publish the source of each release: a maintainer applies an accepted pull request in Samva's own
-repository and credits you in the release that ships it; their CONTRIBUTING.md has the details.
+## Contribute
 
-Please report a security vulnerability privately to [support@samva.dev](mailto:support@samva.dev),
-not in a public issue.
+Open an issue or pull request in the relevant repository. The TypeScript, CLI and OpenAPI
+repositories mirror published releases. Their contributing guides explain how maintainers
+apply accepted changes and credit contributors.
 
-For questions about using Samva, see the [documentation](https://samva.dev/docs).
+Report security vulnerabilities privately to [support@samva.dev](mailto:support@samva.dev).
+
+[Create an account](https://samva.dev/signup) · [Browse the docs](https://samva.dev/docs)
